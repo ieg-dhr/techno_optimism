@@ -1,5 +1,4 @@
-/* Technological Optimism conference website: page scripts.
-   Navigation highlighting while scrolling is handled by Bootstrap's scrollspy (data-spy on <body>). */
+/* Technological Optimism conference website: page scripts. */
 (function () {
     "use strict";
 
@@ -44,8 +43,44 @@
         });
     }
 
+    // Navigation: highlight the current section as soon as its heading is in the upper part of the window
+    // (Bootstrap scrollspy; the offset is a third of the window height instead of a fixed 70 px)
+    function initScrollSpy() {
+        if (!window.jQuery || !jQuery.fn.scrollspy) {
+            return;
+        }
+        var $body = jQuery(document.body);
+        function spyOffset() {
+            return Math.round(window.innerHeight / 3);
+        }
+        $body.scrollspy({ target: "#bs-example-navbar-collapse-1", offset: spyOffset() });
+        jQuery(window).on("resize", function () {
+            var spy = $body.data("bs.scrollspy");
+            if (spy) {
+                spy.options.offset = spyOffset();
+                spy.refresh();
+                spy.process();
+            }
+        });
+    }
+
+    // Mobile navigation: close the menu after a menu item has been tapped
+    function initMobileMenu() {
+        if (!window.jQuery || !jQuery.fn.collapse) {
+            return;
+        }
+        var $menu = jQuery("#bs-example-navbar-collapse-1");
+        $menu.on("click", "a", function () {
+            if ($menu.hasClass("in")) {
+                $menu.collapse("hide");
+            }
+        });
+    }
+
     document.addEventListener("DOMContentLoaded", function () {
         initDayTabs();
         initMapConsent();
+        initScrollSpy();
+        initMobileMenu();
     });
 })();
