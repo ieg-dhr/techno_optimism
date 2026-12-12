@@ -29,17 +29,14 @@
             return;
         }
         button.addEventListener("click", function () {
-            var wrapper = document.createElement("div");
             var iframe = document.createElement("iframe");
-            wrapper.className = "google-map";
+            iframe.className = "venue-iframe";
             iframe.src = placeholder.getAttribute("data-src");
             iframe.title = "Map: Leibniz Institute of European History, Mainz";
             iframe.loading = "lazy";
             iframe.referrerPolicy = "no-referrer-when-downgrade";
             iframe.setAttribute("allowfullscreen", "");
-            iframe.style.border = "0";
-            wrapper.appendChild(iframe);
-            placeholder.parentNode.replaceChild(wrapper, placeholder);
+            placeholder.parentNode.replaceChild(iframe, placeholder);
         });
     }
 

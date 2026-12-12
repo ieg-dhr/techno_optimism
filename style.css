@@ -667,20 +667,6 @@ body {
 }
 
 
-/*google map*/
-
-.google-map {
-    padding-bottom: 50%;
-    position: relative;
-}
-
-.google-map iframe {
-    height: 100%;
-    width: 100%;
-    left: 0;
-    top: 0;
-    position: absolute;
-}
 .row-flex-center {
     display: -webkit-box;
     display: -webkit-flex;
@@ -713,17 +699,96 @@ body {
 }
 
 
-/* Map: two-click solution (Google Maps is only loaded on request) */
+/* Venue: information card and map side by side, same height */
+
+@media only screen and (min-width: 992px) {
+    .venue-row {
+        display: flex;
+    }
+    .venue-row:before,
+    .venue-row:after {
+        display: none;
+    }
+    .venue-row > [class*="col-"] {
+        float: none;
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+.venue-card {
+    flex: 1 1 auto;
+    background-color: #FEFEFE;
+    border-top: 4px solid #8e1c3f;
+    box-shadow: 0 6px 24px -10px rgba(52, 52, 52, 0.25);
+    padding: 28px 32px 30px;
+}
+
+.venue-intro {
+    font: 18px Raleway, sans-serif;
+    line-height: 1.6;
+    color: #343434;
+    margin: 0;
+}
+
+.venue-label {
+    font: 600 13px Raleway, sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #8e1c3f;
+    margin: 24px 0 6px;
+}
+
+.venue-text {
+    font: 17px Raleway, sans-serif;
+    font-style: normal;
+    line-height: 1.6;
+    color: #343434;
+    margin: 0;
+}
+
+.venue-small {
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+.venue-text a {
+    color: #8e1c3f;
+    text-decoration: underline;
+}
+
+.venue-text a:hover {
+    color: #3A515F;
+}
+
+.venue-map {
+    position: relative;
+    flex: 1 1 auto;
+    min-height: 340px;
+    background-color: #DDE3E7;
+    border-top: 4px solid #3A515F;
+    box-shadow: 0 6px 24px -10px rgba(52, 52, 52, 0.25);
+    overflow: hidden;
+}
+
+@media only screen and (max-width: 991px) {
+    .venue-map {
+        margin-top: 24px;
+        min-height: 300px;
+    }
+}
 
 .map-consent {
-    background-color: #DDE3E7;
-    border: 1px solid #C5CED4;
-    padding: 30px;
-    min-height: 260px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding: 24px;
     text-align: center;
 }
 
@@ -731,13 +796,22 @@ body {
     font: 16px Raleway, sans-serif;
     line-height: 1.5;
     color: #343434;
-    margin-bottom: 10px;
+    max-width: 380px;
+    margin: 0 0 6px;
 }
 
-.map-links {
-    font: 16px Raleway, sans-serif;
-    margin-top: 12px;
-    text-align: center;
+.map-consent .button-round-dimgray:hover {
+    background-color: transparent;
+    color: #3A515F;
+}
+
+.venue-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
 }
 
 
