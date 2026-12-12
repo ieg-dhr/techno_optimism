@@ -50,6 +50,7 @@
     --fs-label: 14px;     /* navigation and uppercase labels */
     --lh-body: 1.6;
     --lh-heading: 1.25;
+    --measure: calc(41.5 * var(--fs-body));   /* line length of long running text: about 85 characters (747px) */
 }
 
 @media only screen and (min-width: 768px) and (max-width: 1199px) {
@@ -562,9 +563,11 @@ body {
     background-color: #bbb;
     border-radius: 50%;
     display: block;
-    height: 30vh;
-    margin: 20px auto;
     width: 30vh;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin: 20px auto;
     object-fit: cover;
 }
 
@@ -573,7 +576,7 @@ body {
         background-color: #bbb;
         border-radius: 70%;
         display: block;
-        height: 15vh;
+        height: auto;
         margin: 20px auto;
         width: 15vh;
     }
@@ -643,6 +646,9 @@ body {
     margin-top: 40px;
     margin-bottom: 60px; /* Den großen Abstand lassen wir, damit es luftig bleibt */
     color: #8e1c3f;
+    max-width: var(--measure);   /* same width as the abstract below */
+    margin-left: auto;
+    margin-right: auto;
 }
 
 /* Optimierung für mobile Bildschirme */
@@ -653,11 +659,11 @@ body {
 }
 
 
-/* Long running text (About): narrower measure for readability, justified with hyphenation.
+/* Long running text (About, Keynote): limited line length, justified with hyphenation.
    Hyphenation needs the language of the page (<html lang="en">). */
 
 .prose {
-    max-width: 35em;            /* about 70 characters per line */
+    max-width: var(--measure);
     margin: 0 auto 1em;
     text-align: justify;
     -webkit-hyphens: auto;
@@ -667,6 +673,15 @@ body {
 
 .prose:last-child {
     margin-bottom: 0;
+}
+
+/* Keynote: portrait and short biography share the text edges of the abstract above */
+@media only screen and (min-width: 992px) {
+    .keynote-bio {
+        max-width: calc(var(--measure) + 30px);   /* + the 2 x 15px column padding */
+        margin-left: auto;
+        margin-right: auto;
+    }
 }
 
 
