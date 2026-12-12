@@ -10,3 +10,6 @@ desktop.ini
 .vscode/
 .idea/
 *.swp
+
+# Files Claude saved into this folder (screenshots etc.)
+Claude outputs/
