@@ -685,6 +685,72 @@ body {
 }
 
 
+/* People (organisers, keynote speaker): name as link, affiliation, ORCID iD
+   ORCID display: iD icon plus full https URL, both linked (ORCID iD display guidelines) */
+
+.person-name {
+    font-family: var(--font);
+    font-size: var(--fs-body);
+    font-weight: 600;
+    line-height: var(--lh-heading);
+    text-align: center;
+    margin: 0 0 6px;
+}
+
+.person-name a,
+.person-link {
+    color: #343434;
+    text-decoration: none;
+}
+
+.person-name a:hover,
+.person-link:hover {
+    color: #8e1c3f;
+    text-decoration: underline;
+}
+
+.person-meta {
+    font-family: var(--font);
+    font-size: var(--fs-small);
+    font-weight: 400;
+    line-height: var(--lh-body);
+    color: #343434;
+    text-align: center;
+    margin: 0;
+}
+
+.person-meta-left {
+    text-align: left;
+    margin-top: 12px;
+}
+
+.orcid {
+    color: #3A515F;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.orcid:hover {
+    color: #3A515F;
+    text-decoration: underline;
+}
+
+.orcid-icon {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    vertical-align: -2px;
+}
+
+/* Narrow phones: compact ORCID iD format (icon + 16-digit iD, still linked to the full URL) */
+@media only screen and (max-width: 419px) {
+    .orcid-prefix {
+        display: none;
+    }
+}
+
+
 /* Venue: information card and map side by side, same height */
 
 @media only screen and (min-width: 992px) {

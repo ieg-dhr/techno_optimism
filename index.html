@@ -16,9 +16,168 @@
     <link rel="stylesheet" href="vendor/bootstrap-3.4.1/css/bootstrap.min.css">
     <link rel="stylesheet" href="vendor/bootstrap-3.4.1/css/bootstrap-theme.min.css">
     <!-- Own styles after Bootstrap, so that they take precedence -->
-    <link rel="stylesheet" href="style.css?v=2026-12-12-5">
+    <link rel="stylesheet" href="style.css?v=2026-12-12-7">
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="img/ieg-icon.png">
+    <!-- Structured data (schema.org) for search engines: conference, organisers, keynote speaker and their identifiers (ORCID, GND, Wikidata, VIAF, ISNI, ROR) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Event",
+          "@id": "https://ieg-dhr.github.io/techno_optimism/#event",
+          "name": "Technological Optimism in 1970s and 1980s Popular Culture: Innovation, Creativity, Prosperity, and Freedom",
+          "description": "International conference on the cultural and intellectual roots of technological optimism in the popular culture of the 1970s and 1980s, held at the Leibniz Institute of European History (IEG) in Mainz.",
+          "url": "https://ieg-dhr.github.io/techno_optimism/",
+          "startDate": "2026-04-15",
+          "endDate": "2026-04-17",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "inLanguage": "en",
+          "location": {
+            "@id": "https://ieg-dhr.github.io/techno_optimism/#venue"
+          },
+          "organizer": [
+            {
+              "@id": "https://ieg-dhr.github.io/techno_optimism/#wood"
+            },
+            {
+              "@id": "https://ieg-dhr.github.io/techno_optimism/#wuebbena"
+            },
+            {
+              "@id": "https://ror.org/059dyrr28"
+            }
+          ],
+          "performer": {
+            "@id": "https://ieg-dhr.github.io/techno_optimism/#keazor"
+          },
+          "subEvent": {
+            "@type": "Event",
+            "@id": "https://ieg-dhr.github.io/techno_optimism/#keynote",
+            "name": "Keynote lecture: The “Wonder of it All”-Syndrome? Science Fiction between Techno-Optimism and Disenchantment in the 1970s and the 1980s",
+            "startDate": "2026-04-16T16:30:00+02:00",
+            "endDate": "2026-04-16T17:30:00+02:00",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "location": {
+              "@id": "https://ieg-dhr.github.io/techno_optimism/#venue"
+            },
+            "performer": {
+              "@id": "https://ieg-dhr.github.io/techno_optimism/#keazor"
+            }
+          }
+        },
+        {
+          "@type": "Place",
+          "@id": "https://ieg-dhr.github.io/techno_optimism/#venue",
+          "name": "Leibniz Institute of European History (IEG)",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Alte Universitätsstraße 19",
+            "postalCode": "55116",
+            "addressLocality": "Mainz",
+            "addressCountry": "DE"
+          }
+        },
+        {
+          "@type": "ResearchOrganization",
+          "@id": "https://ror.org/059dyrr28",
+          "name": "Leibniz Institute of European History (IEG)",
+          "alternateName": "Leibniz-Institut für Europäische Geschichte",
+          "url": "https://www.ieg-mainz.de/en/",
+          "sameAs": [
+            "https://ror.org/059dyrr28",
+            "https://d-nb.info/gnd/16340410-0"
+          ]
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "@id": "https://ror.org/038t36y30",
+          "name": "Heidelberg University",
+          "url": "https://www.uni-heidelberg.de/en",
+          "sameAs": [
+            "https://ror.org/038t36y30"
+          ]
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "@id": "https://ror.org/02re32a17",
+          "name": "Mainz University of Applied Sciences",
+          "alternateName": "Hochschule Mainz",
+          "url": "https://www.hs-mainz.de/en/",
+          "sameAs": [
+            "https://ror.org/02re32a17"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://ieg-dhr.github.io/techno_optimism/#wood",
+          "name": "John C. Wood",
+          "alternateName": "John Carter Wood",
+          "givenName": "John",
+          "familyName": "Wood",
+          "url": "https://www.ieg-mainz.de/en/person/wood/",
+          "image": "https://ieg-dhr.github.io/techno_optimism/img/john.jpg",
+          "affiliation": {
+            "@id": "https://ror.org/059dyrr28"
+          },
+          "sameAs": [
+            "https://orcid.org/0000-0003-0592-9049",
+            "https://d-nb.info/gnd/133168794",
+            "https://www.wikidata.org/wiki/Q96696202",
+            "https://viaf.org/viaf/55328900",
+            "https://isni.org/isni/0000000041529235"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://ieg-dhr.github.io/techno_optimism/#wuebbena",
+          "name": "Thorsten Wübbena",
+          "givenName": "Thorsten",
+          "familyName": "Wübbena",
+          "url": "https://www.ieg-mainz.de/en/person/wuebbena/",
+          "image": "https://ieg-dhr.github.io/techno_optimism/img/thorsten.jpg",
+          "affiliation": [
+            {
+              "@id": "https://ror.org/059dyrr28"
+            },
+            {
+              "@id": "https://ror.org/02re32a17"
+            }
+          ],
+          "sameAs": [
+            "https://orcid.org/0000-0001-8172-6097",
+            "https://d-nb.info/gnd/123312396",
+            "https://www.wikidata.org/wiki/Q42737846",
+            "https://viaf.org/viaf/30441689",
+            "https://isni.org/isni/0000000058871715",
+            "https://www.thorstenwuebbena.de/"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://ieg-dhr.github.io/techno_optimism/#keazor",
+          "name": "Henry Keazor",
+          "givenName": "Henry",
+          "familyName": "Keazor",
+          "url": "https://www.kunst.uni-heidelberg.de/de/institut/personen/henry-keazor",
+          "image": "https://ieg-dhr.github.io/techno_optimism/img/keazor.jpg",
+          "jobTitle": "Professor of Early Modern and Contemporary Art History",
+          "affiliation": {
+            "@id": "https://ror.org/038t36y30"
+          },
+          "sameAs": [
+            "https://orcid.org/0000-0002-0215-0577",
+            "https://d-nb.info/gnd/13374423X",
+            "https://www.wikidata.org/wiki/Q1606940",
+            "https://viaf.org/viaf/69097360",
+            "https://isni.org/isni/0000000115264437"
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -233,16 +392,17 @@
 
             <div class="row row-flex-center keynote-bio">
                 <div class="col-md-4">
-                    <a href="https://www.kunst.uni-heidelberg.de/de/institut/personen/henry-keazor" target="_blank">
+                    <a href="https://www.kunst.uni-heidelberg.de/de/institut/personen/henry-keazor" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
                         <img src="img/keazor.jpg" alt="Henry Keazor" class="circle">
                     </a>
                 </div>
                 <div class="col-md-8">
                     <p class="color-black p-section prose">
-                        <b>Henry Keazor</b> is professor for Early Modern and Contemporary Art History at Heidelberg University. His areas of expertise combine art historical scholarship (French and Italian Baroque painting, contemporary architecture)
+                        <b><a href="https://www.kunst.uni-heidelberg.de/de/institut/personen/henry-keazor" target="_blank" rel="noopener noreferrer" class="person-link">Henry Keazor</a></b> is professor for Early Modern and Contemporary Art History at Heidelberg University. His areas of expertise combine art historical scholarship (French and Italian Baroque painting, contemporary architecture)
                         with interdisciplinary approaches to media, culture and authenticity in visual arts (music videos, the reception of art in literature and the media, and art forgery). He has founded a research collection of forged artworks for
                         teaching and analysis, and currently co-leads a DFG-funded project on <a href="https://forgeries-and-networks.github.io/ForNetWeb/">“Forgeries and Networks (ForNet)”</a>. He is also one of the PIs in the <a href="https://www.sfb1671.uni-heidelberg.de/en">CRC 1671 Home(s): Phenomena, Practices, Representations</a>                        at Heidelberg University.
                     </p>
+                    <p class="person-meta person-meta-left"><a class="orcid" href="https://orcid.org/0000-0002-0215-0577" target="_blank" rel="noopener noreferrer"><img src="img/orcid.svg" alt="ORCID iD icon" class="orcid-icon"><span class="orcid-prefix">https://orcid.org/</span>0000-0002-0215-0577</a></p>
                 </div>
             </div>
         </div>
@@ -303,21 +463,21 @@
     <!-- Conference organizers - pictures -->
     <div class="container-fluid background-gray padding-section no-padding-top">
         <div class="container">
-            <!-- Multiply this row until you reach the right numer of your lecturers -->
             <div class="row">
-                <!-- At line 199 put the URL of the lecturer's official page, remove no-user class in the following div if you have no lecturer's photo or, on the contrary, give it the id and associate the corresponding photo as image background in css to it -->
-                <div class="col-md-4 col-md-offset-2 col-sm-6 col-xs-12">
-                    <a href="https://www.ieg-mainz.de/en/person/wood/" target="_blank"><img src="img/john.jpg" alt="Headshot of John C. Wood" class="circle"></a>
-                    <!-- If you leave the br tag, all the hr will be aligned -->
-                    <p class="center-text color-black no-margin-top p-section"><span class="bold">John C. Wood</span></p>
+                <div class="col-md-4 col-md-offset-2 col-sm-6 col-xs-12 person">
+                    <a href="https://www.ieg-mainz.de/en/person/wood/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="img/john.jpg" alt="Headshot of John C. Wood" class="circle"></a>
+                    <p class="person-name"><a href="https://www.ieg-mainz.de/en/person/wood/" target="_blank" rel="noopener noreferrer">John C. Wood</a></p>
+                    <p class="person-meta">Leibniz Institute of European History (IEG), Mainz</p>
+                    <p class="person-meta"><a class="orcid" href="https://orcid.org/0000-0003-0592-9049" target="_blank" rel="noopener noreferrer"><img src="img/orcid.svg" alt="ORCID iD icon" class="orcid-icon"><span class="orcid-prefix">https://orcid.org/</span>0000-0003-0592-9049</a></p>
                     <hr class="color-red hr-circle">
                 </div>
-                <div class="col-md-4 col-sm-6 col-xs-12">
-                    <a href="https://www.ieg-mainz.de/en/person/wuebbena/" target="_blank"><img src="img/thorsten.jpg" alt="Headshot of Thorsten Wübbena" class="circle"></a>
-                    <p class="center-text color-black no-margin-top p-section"><span class="bold">Thorsten Wübbena</span></p>
+                <div class="col-md-4 col-sm-6 col-xs-12 person">
+                    <a href="https://www.ieg-mainz.de/en/person/wuebbena/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="img/thorsten.jpg" alt="Headshot of Thorsten Wübbena" class="circle"></a>
+                    <p class="person-name"><a href="https://www.ieg-mainz.de/en/person/wuebbena/" target="_blank" rel="noopener noreferrer">Thorsten Wübbena</a></p>
+                    <p class="person-meta">Leibniz Institute of European History (IEG), Mainz</p>
+                    <p class="person-meta"><a class="orcid" href="https://orcid.org/0000-0001-8172-6097" target="_blank" rel="noopener noreferrer"><img src="img/orcid.svg" alt="ORCID iD icon" class="orcid-icon"><span class="orcid-prefix">https://orcid.org/</span>0000-0001-8172-6097</a></p>
                     <hr class="color-red hr-circle">
                 </div>
-
             </div>
         </div>
     </div>
