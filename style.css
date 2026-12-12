@@ -653,6 +653,23 @@ body {
 }
 
 
+/* Long running text (About): narrower measure for readability, justified with hyphenation.
+   Hyphenation needs the language of the page (<html lang="en">). */
+
+.prose {
+    max-width: 35em;            /* about 70 characters per line */
+    margin: 0 auto 1em;
+    text-align: justify;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    hyphenate-limit-chars: 6 3 3;   /* only break words of 6+ letters, keep 3+ letters on each side */
+}
+
+.prose:last-child {
+    margin-bottom: 0;
+}
+
+
 /* Venue: information card and map side by side, same height */
 
 @media only screen and (min-width: 992px) {
